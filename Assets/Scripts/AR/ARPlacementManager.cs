@@ -5,6 +5,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
 
+
 public class ARPlacementManager : MonoBehaviour
 {
     // =====================================================
@@ -14,6 +15,9 @@ public class ARPlacementManager : MonoBehaviour
     [Header("AR References")]
     [SerializeField] private ARRaycastManager raycastManager;
 
+    [Header("UI References")]
+    [SerializeField] private ARUIController uiController;
+
 
     // =====================================================
     // Placement Settings
@@ -21,7 +25,6 @@ public class ARPlacementManager : MonoBehaviour
 
     [Header("Placement")]
     [SerializeField] private Transform placedObjectParent;
-    [SerializeField] private float placementDistance = 2f;
 
 
     // =====================================================
@@ -73,9 +76,15 @@ public class ARPlacementManager : MonoBehaviour
 
         StatueData selectedStatue = GameManager.Instance.SelectedStatue;
 
-        if (selectedStatue == null || selectedStatue.statuePrefab == null)
+        if (selectedStatue == null)
         {
             Debug.LogError("No statue has been selected.");
+            return;
+        }
+
+        if (selectedStatue.statuePrefab == null)
+        {
+            Debug.LogError("Selected statue does not have a prefab assigned.");
             return;
         }
 
@@ -102,12 +111,32 @@ public class ARPlacementManager : MonoBehaviour
         if (!TryGetPlacementPose(screenCenter, out Pose hitPose))
             return;
 
+        if (placedObjectParent == null)
+        {
+            Debug.LogError("Placed Object Parent reference is missing.");
+            return;
+        }
+
         placedObject = Instantiate(
             selectedPrefab,
             hitPose.position,
             hitPose.rotation,
             placedObjectParent
         );
+
+        StatueInteraction interaction =
+            placedObject.GetComponent<StatueInteraction>();
+
+        if (interaction == null)
+        {
+            Debug.LogWarning(
+                "StatueInteraction component was not found on the spawned statue."
+            );
+        }
+        else if (uiController != null)
+        {
+            uiController.SetCurrentStatue(interaction);
+        }
 
         Debug.Log("Statue automatically placed.");
     }
@@ -119,6 +148,13 @@ public class ARPlacementManager : MonoBehaviour
 
     private void HandleTouchInput()
     {
+        // Reserve two-finger gestures for scaling.
+        if (Input.touchCount > 1)
+        {
+            isDragging = false;
+            return;
+        }
+
         if (Input.touchCount == 0)
         {
             isDragging = false;
@@ -163,6 +199,9 @@ public class ARPlacementManager : MonoBehaviour
 
     private void MoveStatue(Vector2 screenPosition)
     {
+        if (placedObject == null)
+            return;
+
         if (!TryGetPlacementPose(screenPosition, out Pose hitPose))
             return;
 
@@ -177,6 +216,12 @@ public class ARPlacementManager : MonoBehaviour
     private bool TryGetPlacementPose(Vector2 screenPosition, out Pose hitPose)
     {
         hitPose = default;
+
+        if (raycastManager == null)
+        {
+            Debug.LogError("ARRaycastManager reference is missing.");
+            return false;
+        }
 
         bool hitDetected = raycastManager.Raycast(
             screenPosition,
