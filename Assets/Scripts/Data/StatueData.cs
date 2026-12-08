@@ -18,7 +18,7 @@ public class StatueData : ScriptableObject
     public string history;
 
     [TextArea(3, 6)]
-    public string philosophicalMeaning;
+    public string culturalSignificance;
 
     [Header("Visual")]
     public Sprite thumbnail;

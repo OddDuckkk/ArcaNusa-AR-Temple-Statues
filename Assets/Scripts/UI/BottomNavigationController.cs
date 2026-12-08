@@ -20,6 +20,7 @@ public class BottomNavigationController : MonoBehaviour
     [Header("Pages")]
     [SerializeField] private GameObject aboutUsPage;
     [SerializeField] private GameObject statueListPage;
+    [SerializeField] private GameObject statueDetailPage;
 
 
     // =====================================================
@@ -33,7 +34,7 @@ public class BottomNavigationController : MonoBehaviour
 
         RegisterButtonListeners();
 
-        // Set initial page
+        // Set initial page.
         ShowStatueList();
     }
 
@@ -78,6 +79,12 @@ public class BottomNavigationController : MonoBehaviour
         if (statueListPage == null)
         {
             Debug.LogError("Statue List Page reference is missing.", this);
+            isValid = false;
+        }
+
+        if (statueDetailPage == null)
+        {
+            Debug.LogError("Statue Detail Page reference is missing.", this);
             isValid = false;
         }
 
@@ -132,6 +139,7 @@ public class BottomNavigationController : MonoBehaviour
     {
         aboutUsPage.SetActive(true);
         statueListPage.SetActive(false);
+        statueDetailPage.SetActive(false);
 
         UpdateNavigationState(aboutUsButton);
     }
@@ -140,7 +148,18 @@ public class BottomNavigationController : MonoBehaviour
     {
         aboutUsPage.SetActive(false);
         statueListPage.SetActive(true);
+        statueDetailPage.SetActive(false);
 
+        UpdateNavigationState(statueListButton);
+    }
+
+    public void ShowStatueDetail()
+    {
+        aboutUsPage.SetActive(false);
+        statueListPage.SetActive(false);
+        statueDetailPage.SetActive(true);
+
+        // Keep Statue List selected in bottom navigation.
         UpdateNavigationState(statueListButton);
     }
 
