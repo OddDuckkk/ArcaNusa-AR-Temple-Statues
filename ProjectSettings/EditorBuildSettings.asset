@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu/MainMenu.unity
     guid: 5e230135318d0ab47a3f8b10a5e121ed
   - enabled: 1
+    path: Assets/Scenes/Statue Selection/StatueSelection.unity
+    guid: 2e15969736023a841965a5828b4be62f
+  - enabled: 1
     path: Assets/Scenes/AR/ARScene.unity
     guid: d0e27cdf307e1834d837accf9fa0cb15
   m_configObjects:
