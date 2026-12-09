@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: DEI002_VISNU
+  m_EditorClassIdentifier: 
+  statueID: DEI002
+  statueName: Visnu
+  description: Vishnu is the Hindu god of preservation and protection. As one of
+    the three principal deities of the Trimurti, he is responsible for maintaining
+    cosmic order and protecting the universe from destructive forces.
+  history: In Hindu mythology, Vishnu is known as the preserver of the universe and
+    is traditionally depicted with four arms holding symbolic objects such as a conch,
+    discus, mace, and lotus. He is also associated with several divine incarnations,
+    including Rama and Krishna. Archaeological evidence from Bali reveals various
+    representations of Vishnu dating from the Hindu-Buddhist period between the seventh
+    and fourteenth centuries. In Balinese Hinduism, Vishnu is associated with Pura
+    Puseh and the preservation of life and cosmic harmony.
+  culturalSignificance: Vishnu symbolizes protection, stability, and the preservation
+    of righteousness. His role emphasizes the importance of maintaining balance whenever
+    harmony is threatened. In Balinese tradition, Vishnu is also associated with
+    water and the preservation of life, reflecting the importance of water in agriculture,
+    religious ceremonies, and everyday life.
+  thumbnail: {fileID: 21300000, guid: cbe591adcf02b3146965bbeacc75cab4, type: 3}
+  statuePrefab: {fileID: 1620403956883071934, guid: 23c98d54a7e690747802e90dfe0adccf,
+    type: 3}

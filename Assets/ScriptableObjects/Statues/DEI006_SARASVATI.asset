@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: DEI006_SARASVATI
+  m_EditorClassIdentifier: 
+  statueID: DEI006
+  statueName: Sarasvati
+  description: Saraswati is the Hindu goddess of knowledge, wisdom, learning, and
+    the arts. She represents intellectual growth, creativity, and the pursuit of
+    understanding through education and spiritual knowledge.
+  history: In Hindu mythology, Saraswati is recognized as the goddess of knowledge
+    and sacred learning. She is traditionally depicted wearing white garments and
+    holding symbolic objects such as a manuscript, prayer beads, and a musical instrument
+    called the veena. She is often accompanied by a swan, which represents wisdom
+    and discernment. In Bali, Saraswati is especially honored through Saraswati Day,
+    a religious celebration dedicated to knowledge, education, books, and learning.
+  culturalSignificance: Saraswati symbolizes wisdom, creativity, purity, and the
+    importance of education. In Balinese society, Saraswati Day is an important occasion
+    when students, teachers, and communities express gratitude for knowledge and
+    learning. Books and educational materials are treated with respect during the
+    celebration, reflecting the belief that knowledge is a valuable gift that guides
+    individuals toward a better life.
+  thumbnail: {fileID: 21300000, guid: 75c5483a858a4ee4096e1cf042367f5b, type: 3}
+  statuePrefab: {fileID: 4598621588323992930, guid: 89a47600112286245acef0d01f5cc31d,
+    type: 3}

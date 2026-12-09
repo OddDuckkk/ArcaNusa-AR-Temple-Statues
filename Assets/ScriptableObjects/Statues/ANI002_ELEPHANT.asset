@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: ANI002_ELEPHANT
+  m_EditorClassIdentifier: 
+  statueID: ANI002
+  statueName: Elephant
+  description: The elephant is an important animal motif in Balinese art and architecture.
+    It is commonly associated with strength, wisdom, stability, and dignity, and
+    appears in traditional stone carvings and decorative temple ornaments.
+  history: Elephant imagery has been incorporated into Indonesian and Balinese artistic
+    traditions through religious influences and local sculptural practices. In Balinese
+    architecture, stylized elephant forms are known as Karang Gajah, a decorative
+    motif inspired by the shape and characteristics of the elephant. These motifs
+    are used to enrich temple structures, architectural ornaments, and traditional
+    sculptures. Elephant imagery is also connected to Hindu iconography, particularly
+    through Ganesha, the elephant-headed deity.
+  culturalSignificance: The elephant symbolizes strength, wisdom, stability, and
+    protection. In Balinese decorative art, Karang Gajah demonstrates the relationship
+    between nature and artistic expression, transforming animal forms into meaningful
+    architectural ornaments. Its association with Ganesha also connects the elephant
+    with knowledge, intelligence, and the removal of obstacles. These representations
+    reflect the influence of Hindu philosophy and the creativity of Balinese artisans.
+  thumbnail: {fileID: 21300000, guid: 7c57dfe898526bb479244b25ef7c7a37, type: 3}
+  statuePrefab: {fileID: 2702609182836271338, guid: bdc14090e04c23048b10f6049cbd56e9,
+    type: 3}

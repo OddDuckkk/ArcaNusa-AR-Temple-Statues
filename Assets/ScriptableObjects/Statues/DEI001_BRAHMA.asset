@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: DEI001_BRAHMA
+  m_EditorClassIdentifier: 
+  statueID: DEI001
+  statueName: Brahma
+  description: Brahma is the Hindu god of creation and one of the three principal
+    deities of the Trimurti. He represents the creative force responsible for bringing
+    the universe and all living beings into existence.
+  history: In Hindu mythology, Brahma is recognized as the creator of the universe.
+    He is traditionally depicted with four faces, symbolizing his ability to observe
+    the four cardinal directions and his association with sacred knowledge. In Balinese
+    Hinduism, Brahma is an important member of the Trimurti, alongside Vishnu and
+    Shiva. He is traditionally associated with Pura Desa, which represents the aspect
+    of creation within the village temple system.
+  culturalSignificance: Brahma symbolizes creation, beginnings, and the continuous
+    emergence of life. In Balinese Hindu philosophy, his role represents the creative
+    aspect of the cosmic cycle. He is also associated with the southern direction
+    and the color red in traditional Balinese symbolism. His presence reflects the
+    importance of creation and balance in maintaining the harmony of the universe.
+  thumbnail: {fileID: 21300000, guid: a6cd962e2b6824146ac838a498bf75c3, type: 3}
+  statuePrefab: {fileID: 2638923738232211736, guid: 0f83c64ca77a4c444bf3c4cf90b811d2,
+    type: 3}

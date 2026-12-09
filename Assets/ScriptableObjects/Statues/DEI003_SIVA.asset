@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: DEI003_SIVA
+  m_EditorClassIdentifier: 
+  statueID: DEI003
+  statueName: Siva
+  description: Shiva is one of the principal deities in Hinduism and a central figure
+    in Balinese Hindu theology. He represents transformation, dissolution, and the
+    continuous cycle of life, death, and rebirth.
+  history: In Hindu mythology, Shiva is known as the deity responsible for the dissolution
+    and transformation of the universe. He is commonly depicted with four arms, a
+    third eye, a trident, and distinctive attributes associated with his divine power.
+    In Bali, Shiva holds a particularly important position in religious traditions
+    and is associated with Pura Dalem. His worship and teachings have significantly
+    influenced Balinese Hindu philosophy, rituals, and temple architecture.
+  culturalSignificance: Shiva represents transformation and the restoration of cosmic
+    balance. In Balinese Hinduism, dissolution is not simply an ending but also a
+    necessary process that allows renewal and new beginnings. Shiva is also associated
+    with purification and spiritual power. His significance can be seen in sacred
+    symbols such as the Lingga and in various religious ceremonies throughout Bali.
+  thumbnail: {fileID: 21300000, guid: 80c4928d353d7434db1adf66a6c9a7a0, type: 3}
+  statuePrefab: {fileID: 7566305798218949760, guid: 2b22dbc0e45ce83409b22bda716e681a,
+    type: 3}

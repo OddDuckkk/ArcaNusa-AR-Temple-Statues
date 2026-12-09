@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: DEI005_GANESHA
+  m_EditorClassIdentifier: 
+  statueID: DEI005
+  statueName: Ganesha
+  description: Ganesha is the elephant-headed Hindu deity associated with wisdom,
+    knowledge, and the removal of obstacles. He is widely worshipped as a divine
+    protector and is often honored before beginning important activities.
+  history: In Hindu mythology, Ganesha is the son of Shiva and Parvati. He is recognized
+    by his distinctive elephant head, which is associated with wisdom, intelligence,
+    and spiritual understanding. Ganesha is traditionally depicted with a human body,
+    a large elephant head, and several arms carrying symbolic objects. In Bali, statues
+    of Ganesha can be found in temples, sacred entrances, and other important places.
+    His worship is connected to the Ganapatya tradition, which historically formed
+    part of the religious influences incorporated into Balinese Hinduism.
+  culturalSignificance: Ganesha represents wisdom, intelligence, perseverance, and
+    the ability to overcome challenges. He is regarded as a guardian against obstacles
+    and a source of guidance when beginning new endeavors. In Balinese culture, his
+    statues are often placed in spiritually significant locations, symbolizing protection,
+    knowledge, and the pursuit of a successful and harmonious life.
+  thumbnail: {fileID: 21300000, guid: c97f5ab7ce11e4748bcebf2b4f5f0989, type: 3}
+  statuePrefab: {fileID: 6363311099284117450, guid: e38dbb7331d1ec444a2d9c1be7eab853,
+    type: 3}

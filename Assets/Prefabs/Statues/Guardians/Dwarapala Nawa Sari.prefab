@@ -158,6 +158,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5593468316065261466}
   - component: {fileID: 298349108987190328}
+  - component: {fileID: 4258799143821554044}
   m_Layer: 0
   m_Name: Dwarapala Nawa Sari
   m_TagString: Untagged
@@ -172,7 +173,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5202847590048296401}
-  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 2.5, y: 2.5, z: 2.5}
   m_ConstrainProportionsScale: 0
@@ -193,6 +194,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef50e8350d69d344b8c86b3c6e6bdd37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4258799143821554044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5202847590048296401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5003e7a051a499f4297036ff938b1ff0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rotationStep: 15
+  minScale: 0.5
+  maxScale: 2
 --- !u!1 &5288548499774199481
 GameObject:
   m_ObjectHideFlags: 0
@@ -216,7 +232,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5288548499774199481}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -224,7 +240,7 @@ Transform:
   - {fileID: 3473880766836824801}
   m_Father: {fileID: 5593468316065261466}
   m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!1 &5535749761038407728
 GameObject:
   m_ObjectHideFlags: 0

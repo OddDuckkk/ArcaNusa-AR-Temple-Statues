@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8af5fdadc679df43b50a9350fe40e06, type: 3}
+  m_Name: ANI003_DRAGON
+  m_EditorClassIdentifier: 
+  statueID: ANI003
+  statueName: Dragon
+  description: Naga is a mythical serpent or dragon-like creature found in Balinese
+    mythology and traditional temple architecture. It symbolizes protection, prosperity,
+    and the connection between the natural and spiritual worlds.
+  history: Naga originates from ancient Hindu and regional Southeast Asian mythological
+    traditions. In Bali, Naga figures appear in temple architecture, stone carvings,
+    and sacred decorative structures. One notable example can be found at Goa Gajah
+    Temple in Ubud, where a dragon-like Naga sculpture decorates one of the temple
+    pillars. Its presence demonstrates how mythological creatures have been incorporated
+    into Balinese religious art and architecture.
+  culturalSignificance: Naga represents protection, prosperity, and the power of
+    nature. In Balinese cultural beliefs, it is associated with forces that safeguard
+    sacred places and maintain harmony between the spiritual and physical worlds.
+    Its presence in temple architecture reflects the importance of mythical guardians
+    in protecting sacred environments. Naga is also associated with water, fertility,
+    and abundance in broader Hindu and Southeast Asian traditions.
+  thumbnail: {fileID: 21300000, guid: 3c120146b5afb514aaeb94afff452c25, type: 3}
+  statuePrefab: {fileID: 2527649313269092661, guid: bab973649a1dfef4287f6f6e3ef82e16,
+    type: 3}
